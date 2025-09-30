@@ -1,0 +1,11 @@
+<form method="post" asp-controller="Account" asp-action="Login">
+    <input type="hidden" name="returnUrl" value="@Context.Request.Query["ReturnUrl"]" />
+
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required />
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required />
+
+    <button type="submit">Login</button>
+</form>
